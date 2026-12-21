@@ -1,0 +1,7 @@
+﻿Dept_ID,Dept_Name,Manager_ID,Location,Budget
+DEPT001,IT,EMP0121,Erode,622600
+DEPT002,Finance,EMP0127,Erode,620921
+DEPT003,Sales,EMP0196,Hyderabad,1405718
+DEPT005,HR,EMP0123,Coimbatore,1451927
+DEPT006,Marketing,EMP0071,Chennai,1894473
+DEPT008,Operations,EMP0150,Coimbatore,4036853
